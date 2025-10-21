@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="circle-wrapper">
+      <!-- Curved Text Around Circle -->
+      <svg viewBox="0 0 300 300" class="circle-svg">
+        <defs>
+          <path id="textPath" d="M150,150 m-120,0 a120,120 0 1,1 240,0 a120,120 0 1,1 -240,0" />
+        </defs>
+        <text fill="#003344" font-size="14" font-weight="bold">
+        </text>
+      </svg>
+
+      <!-- Circular Image -->
+      <div class="circle-image">
+        <img src="https://cdn-icons-png.freepik.com/512/8427/8427055.png" alt=Camera Icon" />
+      </div>
+    </div>
+
+     <nav class="nav-soft">
+    <a href="index.html">Home</a>
+    <a href="resume.html">My Resume</a>
+    <a href="docs.html">Documentations</a>
+  </nav>
+
+
+    <h1 class="section-title">WORKS</h1>
+  
+    
+  <main class="projects-container">
+   <div class="project-card fade-in">
+      <img src="https://media.discordapp.net/attachments/1217402597690834954/1412751593912406057/fbbc85b6-a1aa-4ff6-89d8-f051537692d4.jpg?ex=68b96ef3&is=68b81d73&hm=a47f669efd0ed27d5fa2953c40ac641124bb260efa8cda33d9649acbf2b2ba2c&=&format=webp&width=656&height=491" alt="Project 1" class="project-img" />
+      <div class="project-info">
+        <h2>Quiz Application</h2>
+        <p>A simple C# quiz application wherein students can take a quiz, make a quiz, and view their scores after. </p>
+        
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <img src="https://media.discordapp.net/attachments/1217402597690834954/1412751594612592683/shopdex.png?ex=68b96ef3&is=68b81d73&hm=6ba5bfe219fee5fd9f138bc65a7d9571b3ddc21c07af16f6eaf561edb0e1e7dd&=&format=webp&quality=lossless&width=1005&height=585" alt="Project 2" class="project-img" />
+      <div class="project-info">
+        <h2>E-Commerce Web</h2>
+        <p>HTML, Javascript, and CSS made e-commerce webpage wherein users can view and checkout their items. </p> 
+      </div>
+    </div>
+   <div class="project-card fade-in">
+      <img src="https://media.discordapp.net/attachments/1217402597690834954/1412751595267162203/Untitled43_20250515151725.png?ex=68b96ef3&is=68b81d73&hm=0436a1501255bc19bf3b6dc615ecca85cbc1dcb599228fa0d59b7d95a9dfda77&=&format=webp&quality=lossless&width=1005&height=629" alt="Project 3" class="project-img" />
+      <div class="project-info">
+        <h2>Bid Bandits</h2>
+        <p>  </p>
+      </div>
+    </div>
+  </main>
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  document.querySelectorAll('.fade-in').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
